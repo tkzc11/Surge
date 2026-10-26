@@ -197,7 +197,7 @@ DOMAIN,cdn.prod.uidapi.com
 DOMAIN,cdn.quantummetric.com
 DOMAIN,cdn.sophi.io
 DOMAIN,cdn.tinypass.com
-DOMAIN,cdn.taboola.com
+# DOMAIN,cdn.taboola.com
 DOMAIN,cdn.viglink.com
 DOMAIN,cdn.webpushr.com
 DOMAIN,cdn.wwads.cn
@@ -591,7 +591,6 @@ DOMAIN,sdkgen.data.tianwenca.com
 DOMAIN,sdkquic.e.qq.com
 DOMAIN,sdkreport.e.qq.com
 DOMAIN,sdk-events.inner-active.mobi
-# DOMAIN,searchapi.agoda.com
 DOMAIN,secure.quantserve.com
 DOMAIN,securemetrics.apple.com.cn
 DOMAIN,segment-data-us-east.zqtk.net
@@ -689,7 +688,6 @@ DOMAIN,tracking.miui.com
 DOMAIN,tracking.oopz.cn
 DOMAIN,trackingprd.hwwt8.com
 DOMAIN,trackjs.com
-DOMAIN,trc.taboola.com
 DOMAIN,treatment.grammarly.com
 DOMAIN,triplewhale-pixel.web.app
 DOMAIN,trkapi.impact.com
