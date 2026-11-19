@@ -408,6 +408,7 @@ DOMAIN,log-auth.zztfly.com
 DOMAIN,logbk.amemv.com
 DOMAIN,logbk-qd.amemv.com
 DOMAIN,loggw.alipay.com
+DOMAIN,loggw.alipaydns.com
 DOMAIN,loggw-ex.alipay.com
 DOMAIN,loggw-exsdk.alipay.com
 DOMAIN,logs.amap.com
@@ -419,6 +420,7 @@ DOMAIN,log0-misc-lf.amemv.com
 DOMAIN,log1.cmpassport.com
 DOMAIN,log2.cmpassport.com
 DOMAIN,log3-misc-lf.amemv.com
+DOMAIN,log32-normal-useast1a.tiktokv.com
 DOMAIN,log5-misc-lf.amemv.com
 DOMAIN,lptag.liveperson.net
 DOMAIN,lptag.messaging.optus.com.au
@@ -442,7 +444,7 @@ DOMAIN,mid4.linkedin.com
 DOMAIN,mobads.baidu.com
 DOMAIN,mobile.confsettings.com
 DOMAIN,mobileconfig.sascdn.com
-DOMAIN,mobilegw.stable.alipay.net
+DOMAIN,mobilegw.stable.alipay.net // Empty DNS Result
 DOMAIN,mobiletelemetry.ebay.com
 DOMAIN,mobile-production.content-square.net
 DOMAIN,mon.isnssdk.com
@@ -454,6 +456,7 @@ DOMAIN,mon11-misc-lf.amemv.com
 DOMAIN,monitor.music.qq.com
 DOMAIN,monorail-edge.shopifysvc.com
 DOMAIN,mparticle.weather.com
+DOMAIN,multi-az-ulog.gifshow.com
 DOMAIN,mum.alibabachengdun.com
 DOMAIN,mr.fullstory.com
 DOMAIN,msg.qy.net
@@ -492,15 +495,10 @@ DOMAIN,optm.optus.com.au
 DOMAIN,orbit.jd.com
 DOMAIN,oth.eve.mdt.qq.com
 DOMAIN,oth.str.mdt.qq.com
-DOMAIN,p.typekit.net
-DOMAIN,p1.pstatp.com
-DOMAIN,p3.pstatp.com
-DOMAIN,p9.pstatp.com
 DOMAIN,pangolin.snssdk.com
 DOMAIN,pangolin16.isnssdk.com
 DOMAIN,personalization.bloomberg.com
 DOMAIN,pgdt.gtimg.cn
-DOMAIN,pafms.ocbc.com
 DOMAIN,perf-events.cloud.unity3d.com
 DOMAIN,pglstatp-toutiao.com
 DOMAIN,pi.ispot.tv
@@ -584,6 +582,7 @@ DOMAIN,sdk.open.talk.gepush.com
 DOMAIN,sdk.open.talk.igexin.com
 DOMAIN,sdk.out.usbla.net
 DOMAIN,sdk.privacy-center.org
+DOMAIN,sdk.reg.163.com
 DOMAIN,sdk.ssp.admobile.top
 DOMAIN,sdkapi.netmera.com
 DOMAIN,sdkapicdn.applanga.com
@@ -701,21 +700,18 @@ DOMAIN,umengacs.m.taobao.com
 DOMAIN,umini.shujupie.com
 DOMAIN,unagi-na.amazon.com
 DOMAIN,unet.ucweb.com
-DOMAIN,up-hl.3g.aq.com // Test
-DOMAIN,up-hl.3g.qq.com // Test
-DOMAIN,uri6.com
-DOMAIN,use1.fptls.com
+DOMAIN,up-hl.3g.aq.com // Empty DNS Result
+DOMAIN,up-hl.3g.qq.com
+DOMAIN,uri6.com // Empty DNS Result
 DOMAIN,use1-turn.fpjs.io
-DOMAIN,vcs.snssdk.com
+DOMAIN,vcs.snssdk.com // Test
 DOMAIN,visitor.omnitagjs.com
-DOMAIN,vs.biz.weibo.com
 DOMAIN,w.usabilla.com
 DOMAIN,w3-reporting.reddit.com
 DOMAIN,w3-reporting-nel.reddit.com
 DOMAIN,weather-analytics-events.apple.com
-DOMAIN,web-player-tracker.biliapi.net
+DOMAIN,web-player-tracker.biliapi.net // Empty DNS Result
 DOMAIN,weblog.xiamenair.com
-DOMAIN,wesing-test.tmeoa.com
 DOMAIN,wgo.mmstat.com
 DOMAIN,who.nie.easebar.com
 DOMAIN,wkrd.tingyun.com
@@ -729,10 +725,7 @@ DOMAIN,www.everestjs.net
 DOMAIN,www.googleadservices.com
 DOMAIN,www.googletagmanager.com
 DOMAIN,www.fastly-insights.com
-DOMAIN,www.ihezu.cn
 DOMAIN,www.lightboxcdn.com
-DOMAIN,www.mokexapp.io
-DOMAIN,www.sinawap.com
 DOMAIN,www.tns-counter.ru
 DOMAIN,www2.digitalasset.com
 DOMAIN,x.bidswitch.net
@@ -745,7 +738,6 @@ DOMAIN,z.moatads.com
 DOMAIN,zem.outbrainimg.com
 DOMAIN,zgsdk.zhugeio.com
 DOMAIN,zhihu-web-analytics.zhihu.com
-DOMAIN,zz.bdstatic.com
 
 DOMAIN-SUFFIX,0kkkkkt.com
 DOMAIN-SUFFIX,3lift.com
@@ -841,10 +833,12 @@ DOMAIN-SUFFIX,emb-api.com
 DOMAIN-SUFFIX,everestop.io
 DOMAIN-SUFFIX,events.brightline.tv
 DOMAIN-SUFFIX,faiusr.com
+DOMAIN-SUFFIX,feelgood.cn
 DOMAIN-SUFFIX,fivecdm.com
 DOMAIN-SUFFIX,footprintdns.com
 DOMAIN-SUFFIX,foresee.com
 DOMAIN-SUFFIX,forter.com
+DOMAIN-SUFFIX,fptls.com
 DOMAIN-SUFFIX,flashtalking.com
 DOMAIN-SUFFIX,fp.measure.office.com
 DOMAIN-SUFFIX,fwmrm.net
@@ -1001,6 +995,7 @@ DOMAIN-SUFFIX,tapstream.com
 DOMAIN-SUFFIX,tealiumiq.com
 DOMAIN-SUFFIX,telemetry.nbcuott.com
 DOMAIN-SUFFIX,tend.io
+DOMAIN-SUFFIX,tmeoa.com
 DOMAIN-SUFFIX,trace.qq.com
 DOMAIN-SUFFIX,track.miui.com
 DOMAIN-SUFFIX,trackingio.com
