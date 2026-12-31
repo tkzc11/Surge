@@ -385,6 +385,7 @@ DOMAIN,jac.yahoosandbox.com
 DOMAIN,jnn-pa.googleapis.com
 DOMAIN,js.appboycdn.com
 DOMAIN,js.monitor.azure.com
+DOMAIN,js.trendmd.com
 DOMAIN,js-cdn.dynatrace.com
 DOMAIN,kepler.jd.com
 DOMAIN,kuaishou.httpdns.pro
@@ -392,11 +393,10 @@ DOMAIN,kvinit-prod.api.kochava.com
 DOMAIN,k-ring.msedge.net
 DOMAIN,l.e.domain.com.au
 DOMAIN,list.z.qingting.fm
+DOMAIN,live-player-log-service.bytedance.com
 DOMAIN,load77.exelator.com
 DOMAIN,localhost.ptlogin2.qq.com
 DOMAIN,localhost.weixin.qq.com
-DOMAIN,js.trendmd.com
-DOMAIN,rest.locuslabs.com
 DOMAIN,lf.snssdk.com
 DOMAIN,log.api.useinsider.com
 DOMAIN,log.b612kaji.com
@@ -535,6 +535,7 @@ DOMAIN,report.gamecenter.qq.com
 DOMAIN,report.huatuo.qq.com
 DOMAIN,res.mall.10010.cn
 DOMAIN,resolver.msg.xiaomi.net
+DOMAIN,rest.locuslabs.com
 DOMAIN,rili.callmekeji.com
 DOMAIN,rp.hpplay.cn
 DOMAIN,rsc-api.ele.me
